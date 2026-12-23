@@ -1,0 +1,23 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nb-configuration.xml
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+!.env.example
